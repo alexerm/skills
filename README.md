@@ -1,0 +1,20 @@
+# skills
+
+A collection of [Claude Code](https://docs.anthropic.com/en/docs/claude-code) skills.
+
+Drop any folder into `~/.claude/skills/` (or a plugin's `skills/` directory) to make it available.
+
+## Skills
+
+| Skill | What it does |
+|-------|--------------|
+| [`adhd-mode`](./adhd-mode) | Restructure explanations so the gist lands first and the reader can stop at any point. |
+| [`minmaxing`](./minmaxing) | Optimize any measurable outcome (conversion, CTR, page speed, prompt consistency) through disciplined one-change-at-a-time iteration. |
+| [`naming-things`](./naming-things) | Name features, products, and companies using structured generation methods. |
+| [`performance-engineer`](./performance-engineer) | Profile bottlenecks and optimize code, latency, and system performance. |
+| [`prompt-engineering`](./prompt-engineering) | Write, review, and improve production LLM prompts for consistency and reliability. |
+| [`tool-schema-design`](./tool-schema-design) | Design LLM tool/function schemas that stop models from over-filling optional parameters. |
+
+## License
+
+MIT
