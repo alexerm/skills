@@ -13,6 +13,7 @@ Drop any folder into `~/.claude/skills/` (or a plugin's `skills/` directory) to 
 | [`naming-things`](./naming-things) | Name features, products, and companies using structured generation methods. |
 | [`performance-engineer`](./performance-engineer) | Profile bottlenecks and optimize code, latency, and system performance. |
 | [`prompt-engineering`](./prompt-engineering) | Write, review, and improve production LLM prompts for consistency and reliability. |
+| [`solid-code-architect`](./solid-code-architect) | Write and refactor production code following SOLID principles, clean architecture, and a disciplined testing philosophy. |
 | [`tool-schema-design`](./tool-schema-design) | Design LLM tool/function schemas that stop models from over-filling optional parameters. |
 
 ## License
