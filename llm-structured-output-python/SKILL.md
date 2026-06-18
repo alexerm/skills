@@ -17,6 +17,10 @@ Get typed, validated data out of an LLM with pydantic instead of parsing free te
 
 Rule of thumb: **extraction → structured output. Actions → tools.** Don't reach for tool-calling just to get JSON back — native structured output is cleaner.
 
+## Picking a model
+
+For current model IDs, context windows, capabilities, and pricing across providers (Anthropic, OpenAI, Google, xAI, DeepSeek, Mistral, open-weight), see [`models-reference.md`](./models-reference.md). **That data goes stale fast** — confirm against the provider's live Models API / pricing page before committing a model in production.
+
 ## Which library
 
 ```
