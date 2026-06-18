@@ -14,6 +14,7 @@ Drop any folder into `~/.claude/skills/` (or a plugin's `skills/` directory) to 
 | [`performance-engineer`](./performance-engineer) | Profile bottlenecks and optimize code, latency, and system performance. |
 | [`prompt-engineering`](./prompt-engineering) | Write, review, and improve production LLM prompts for consistency and reliability. |
 | [`solid-code-architect`](./solid-code-architect) | Write and refactor production code following SOLID principles, clean architecture, and a disciplined testing philosophy. |
+| [`solid-code-architect-python`](./solid-code-architect-python) | Python-specific variant — SOLID, clean architecture, and testing discipline with Python idioms (type hints, pydantic, pytest, SQLAlchemy/Alembic). |
 | [`tool-schema-design`](./tool-schema-design) | Design LLM tool/function schemas that stop models from over-filling optional parameters. |
 
 ## License
